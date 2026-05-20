@@ -1,0 +1,15 @@
+# Force LF line endings on shell scripts so they run on Windows Git Bash
+*.sh        text eol=lf
+*.cjs       text eol=lf
+*.mjs       text eol=lf
+*.js        text eol=lf
+install.sh  text eol=lf
+
+# Keep PowerShell with CRLF (Windows native)
+*.ps1       text eol=crlf
+
+# Binary-ish
+*.png       binary
+*.jpg       binary
+*.gif       binary
+*.ico       binary

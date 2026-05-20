@@ -1,0 +1,25 @@
+{
+  "version": "1.0.0",
+  "projectType": "marketing",
+  "framework": "marketing-standard",
+  "gates": {
+    "contexto": "warn",
+    "investigacion": "warn",
+    "angulo": "warn",
+    "creacion": "off",
+    "medicion": "warn"
+  },
+  "gateDescriptions": {
+    "contexto": "Verifica que docs/.marketing-standard/marca.md y avatar.md existan y tengan contenido.",
+    "investigacion": "Verifica que exista un análisis de competencia antes de definir ángulo.",
+    "angulo": "Verifica que haya un ángulo creativo definido antes de pasar a Creación.",
+    "creacion": "No bloqueante: permite crear piezas aunque falten campos opcionales.",
+    "medicion": "Verifica que existan KPIs definidos para medir las piezas creadas."
+  },
+  "contextFiles": [
+    "docs/.marketing-standard/marca.md",
+    "docs/.marketing-standard/avatar.md"
+  ],
+  "patternsFile": "docs/.marketing-standard/patterns.md",
+  "calendarFile": "docs/.marketing-standard/calendario.md"
+}
